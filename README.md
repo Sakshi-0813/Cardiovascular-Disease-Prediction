@@ -109,8 +109,6 @@ streamlit run app.py
 
 Open the local URL printed by Streamlit (normally `http://localhost:8501`) in a browser. Use the form to enter values and submit a prediction. The app also shows the test metrics, model comparison, dataset summary, and—if available—SHAP contributions for the submitted row.
 
-### Important: include the project artifacts in Git
-
 The app cannot start from a clone unless the `data/`, `models/`, and (if desired) `results/` files are present. They were excluded by the repository's earlier `.gitignore` rules, so an existing remote clone may not yet contain them. The ignore rules have now been removed; before relying on a fresh clone, add and push the required files from the project directory:
 
 ```bash
@@ -163,6 +161,4 @@ Dependency minimum versions are listed in `requirements.txt`. Serialized scikit-
 - Input categories are encoded values from the source dataset, and SHAP explanations are model-specific rather than causal explanations.
 - This repository provides pre-trained artifacts; the Streamlit app itself does not retrain models.
 
-## License and attribution
 
-No license file is currently included in this repository. Check the dataset's UCI terms and obtain appropriate permission before redistributing this project or its data. Add a repository license if you want to specify how others may reuse the project code.
