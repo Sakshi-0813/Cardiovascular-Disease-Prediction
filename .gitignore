@@ -1,0 +1,10 @@
+# Virtual environment
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Data, heavy models, and generated outputs
+data/
+models/
+results/
