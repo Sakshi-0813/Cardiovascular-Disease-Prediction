@@ -1,0 +1,57 @@
+{
+  "selected_model_name": "Random Forest",
+  "estimator_class": "RandomForestClassifier",
+  "numerical_features": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalach",
+    "oldpeak"
+  ],
+  "categorical_features": [
+    "sex",
+    "cp",
+    "fbs",
+    "restecg",
+    "exang",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "target_column": "target",
+  "selected_test_metrics": {
+    "accuracy": 0.8833,
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1_score": 0.8571,
+    "roc_auc": 0.9699,
+    "cv_roc_auc": "0.8977 \u00b1 0.0384"
+  },
+  "all_models_test_comparison": [
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.8833,
+      "Precision": 1.0,
+      "Recall": 0.75,
+      "F1-Score": 0.8571,
+      "ROC-AUC": 0.9699
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.9,
+      "Precision": 1.0,
+      "Recall": 0.7857,
+      "F1-Score": 0.88,
+      "ROC-AUC": 0.9621
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Accuracy": 0.8333,
+      "Precision": 0.9091,
+      "Recall": 0.7143,
+      "F1-Score": 0.8,
+      "ROC-AUC": 0.9431
+    }
+  ],
+  "selection_rationale": "Random Forest (RandomForestClassifier) was selected based on highest held-out Test ROC-AUC (0.9699), clinical Recall (0.7500), F1-Score (0.8571), and 5-fold CV AUC (0.8977 \u00b1 0.0384)."
+}

@@ -1,0 +1,4 @@
+Model,Train ROC-AUC,5-Fold CV ROC-AUC,Held-Out Test ROC-AUC,Train - Test Gap
+Logistic Regression,0.9178,0.8924 ± 0.0290,0.9621,-0.0443
+Random Forest,0.9644,0.8977 ± 0.0384,0.9699,-0.0055
+Gradient Boosting,0.9382,0.8791 ± 0.0439,0.9431,-0.0049
